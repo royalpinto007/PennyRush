@@ -20,10 +20,11 @@
     "@types/react-dom": "19.3.0",
     "sharp": "$sharp",
     "glob": "14.0.6",
-    "minimatch": "11.0.8",
+    "minimatch": "11.0.10",
     "miniflare": {
       "undici": "7.30.1"
-    }
+    },
+    "terser": "5.51.4"
   },
   "devDependencies": {
     "@types/react": "19.3.0",
